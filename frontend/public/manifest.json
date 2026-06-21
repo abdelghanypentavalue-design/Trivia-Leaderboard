@@ -1,0 +1,17 @@
+{
+  "name": "Shutter Studio Trivia Arena",
+  "short_name": "Trivia Arena",
+  "description": "Live trivia events with real-time leaderboards",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0714",
+  "theme_color": "#7e22ce",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
